@@ -1,0 +1,18 @@
+[project]
+name = "testagent-cli"
+version = "0.1.0"
+description = "TestAgent AI CLI Tool"
+requires-python = ">=3.11"
+dependencies = [
+    "click>=8.1.0",
+    "rich>=13.0.0",
+    "httpx>=0.26.0",
+    "pydantic>=2.5.0",
+]
+
+[project.scripts]
+testagent = "testagent_cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"

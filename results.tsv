@@ -1,0 +1,7 @@
+commit	feature	status	time_spent	description
+existing	agent-core	keep	30min	Agent core with locators, self-healing, generators, executor
+init001	api-service	keep	5min	FastAPI service with tests, executions, agents routers
+init002	tests-api	keep	5min	Tests API: generate from NL, list, get, update, delete
+init003	executions-api	keep	5min	Executions API: run tests, track status, cancel, history
+init004	agents-api	keep	3min	Agents API: locator suggestions, self-healing
+init005	cli-tool	keep	5min	CLI tool: generate, list, run, history, status commands
